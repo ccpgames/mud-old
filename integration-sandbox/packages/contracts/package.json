@@ -11,6 +11,7 @@
     "clean": "pnpm run clean:abi && pnpm run clean:typechain",
     "clean:abi": "rimraf abi",
     "clean:typechain": "rimraf types",
+    "deploy:local": "mud deploy",
     "test": "vitest --run && mud test",
     "tsgen": "mud tsgen --configPath mud.config.ts --out ../client-vanilla/src/mud"
   },

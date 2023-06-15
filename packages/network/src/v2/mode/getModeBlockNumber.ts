@@ -3,7 +3,6 @@ import { getBlockNumberFromModeTable } from "./getBlockNumberFromModeTable";
 
 export async function getModeBlockNumber(client: QueryLayerClient, chainId: number): Promise<number> {
   try {
-    console.log("Get MODE block number", chainId.toString());
     const response = await client.single__GetState({
       table: "block_number",
       namespace: {
